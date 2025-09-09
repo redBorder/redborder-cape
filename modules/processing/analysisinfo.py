@@ -24,6 +24,7 @@ db = Database()
 
 
 def get_running_commit() -> str:
+    return "Redborder branch"
     try:
         git_folder = Path(CUCKOO_ROOT, ".git")
         head_name = Path(git_folder, "HEAD").read_text().split("\n")[0].split(" ")[-1]
