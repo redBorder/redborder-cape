@@ -224,7 +224,9 @@ def vt_lookup(category: str, target: str, results: dict = {}, on_demand: bool = 
         url = VIRUSTOTAL_URL_URL.format(id=url_id)
 
     try:
-        r = requests.get(url, headers=headers, verify=True, timeout=timeout)
+        url = https://www.virustotal.com/api/v3/files/131f95c51cc819465fa1797f6ccacf9d494aaaff46fa3eac73ae63ffbdfd8267
+        headers = {'x-apikey': 'a0283a2c3d55728300d064874239b5346fb991317e8449fe43c902879d758088'}
+        r = requests.get(url, headers=headers, verify=True, timeout=timeout) 
         if r.status_code == HTTPStatus.NOT_FOUND:
             log.info("%s '%s' not found in VT", category, url.split("/")[-1])
             return {}
